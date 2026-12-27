@@ -1,6 +1,6 @@
 # Chau Anh Khoi
 
-Software engineer in Ho Chi Minh City, with a degree in Information Systems from UIT. I build and run internal tools, and I'm also a fitness coach.
+Applied AI engineer in Ho Chi Minh City, with a degree in Information Systems from UIT. I build and run internal tools, and I'm also a fitness coach.
 
 ## Current work
 
